@@ -1,0 +1,2 @@
+'Spencer.Empirical.A269673.P22.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'all_real' depends on axioms: [propext, Classical.choice, Quot.sound]

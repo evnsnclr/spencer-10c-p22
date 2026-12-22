@@ -1,0 +1,44 @@
+An upper bound of 2.69668845 for the Spencer discrepancy constant
+Copyright 2026 Evan Sinclair Smith
+
+The original contributions to this project are licensed under the Apache
+License, Version 2.0. See LICENSE. Third-party materials retain their own
+notices and licences. See licenses/README.md.
+
+Proof credit and project direction: Evan Sinclair Smith.
+AI-assisted research, formalization and review using OpenAI Codex.
+AI-assisted review, replay script, packaging and documentation using
+Anthropic Claude.
+
+Earlier work this proof builds on:
+
+Victor Reis and Zhao Song, arXiv:2609.34471: the variational strategy.
+
+Alex Gu, https://github.com/teorth/optimizationproblems/pull/843: the
+coordinate function, the descent with a trace lemma, the one-sided margin
+polynomial and the weighted vertex rounding. Numerical constants and
+polynomial coefficients from that pull request are transcribed in Lean files
+written for this project, among them lean/Spencer/Global/MarginData.lean,
+BivarMarginData.lean, ExcludedScalar.lean, Rounding.lean and TotalPoly.lean.
+The pull request was contributed to a repository under the Apache License 2.0.
+
+Rahim Iqbal, https://github.com/abdulrahimiqbal/verified-world-records
+(examples/spencer_c10c at 00d4e4a): the scaling that motivates the coordinate
+polynomial.
+
+Ali Uyar, https://github.com/aliuyar1234/verified-math-bounds
+(132-spencer-discrepancy/R2_PROOF.md at 85971c2): earlier use of a rank-one
+correction that couples the rows.
+
+Earlier retunings of the switch in related proofs, not used here:
+Devin Wright (NIGHTFALL), 2.7776191 for Gu's proof and 2.698640087 for the
+2.698642 proof, and Nakul Tiruviluamala, 2.698619032 for the 2.698642 proof.
+The last step of this proof is a retuning of the same kind for another profile.
+
+The order-eight matrix in lean/Spencer/Lower8.lean is the classical Hamming
+code example, described in Victor Reis's 2023 thesis and recorded for this
+constant by Y. H. in https://github.com/teorth/optimizationproblems/pull/170.
+
+No file written by any of these authors is included. Lean and Mathlib are
+downloaded by the build and are not included.
+Thanks to the Lean and Mathlib contributors.

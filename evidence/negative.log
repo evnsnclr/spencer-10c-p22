@@ -1,0 +1,6 @@
+Negative.lean:3:52: error: Type mismatch
+  Spencer.Empirical.A269673.P22.upper
+has type
+  Spencer.Problem10c.C ≤ 269668845 / 100000000
+but is expected to have type
+  Spencer.Problem10c.C ≤ 2696 / 1000
